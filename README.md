@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Shaik Ayman 👋
+**Full-stack developer | Chennai, India | Open to entry-level roles**
 
-<!--
-**shaikparri143/shaikparri143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I build
+- Web apps with React, TypeScript, and Python (FastAPI)
+- PostgreSQL-backed REST APIs
+- Local AI features using Ollama
 
-Here are some ideas to get you started:
+## Featured projects
+- **[ClassPilot](https://github.com/shaikparri143/my-smart-classroom-organiser)**: AI-powered classroom management platform with teacher/student portals, attendance, assignments, and grading.
+- **[UniversityEvent](https://github.com/shaikparri143/UniversityEvent)**: Web app for managing university events, registrations, and student participation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+React · TypeScript · JavaScript · Python · FastAPI · PostgreSQL · Git
+
+## Contact
+[LinkedIn](YOUR-LINK) · your-email@example.com
