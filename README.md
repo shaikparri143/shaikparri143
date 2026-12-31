@@ -14,4 +14,4 @@
 React · TypeScript · JavaScript · Python · FastAPI · PostgreSQL · Git
 
 ## Contact
-[LinkedIn](YOUR-LINK) · your-email@example.com
+[LinkedIn](www.linkedin.com/in/shaik-ayman-affifa-571394331) · shaikparri60@gmail.com
